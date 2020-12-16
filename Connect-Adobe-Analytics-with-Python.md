@@ -3,7 +3,9 @@
 To connect Adobe Analytics with Python, there are multiple things you would required:
 
 > Of couse, Python installed on Machine
+
 > Analytics Package for Python
+
 > AdobeID with Adobe IO account
 
 ***
